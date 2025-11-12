@@ -41,6 +41,10 @@ data/
 *.md
 !README.md
 
+# Logs
+logs/
+*.log
+
 # Input files (optional - uncomment if you don't want to track input PDFs)
 # data/Input/
 
